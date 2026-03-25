@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H2O Master | Idraulica d'Eccellenza</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="tel:+393330000000" class="btn-call-fixed">
+        <span class="phone-icon">📞</span>
+        <span class="call-text">Chiama Ora</span>
+    </a>
+
+    <header>
+        <nav>
+            <div class="logo">H2O<span>MASTER</span></div>
+            <ul>
+                <li><a href="#servizi">Servizi</a></li>
+                <li><a href="#contatti" class="btn-nav">Pronto Intervento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">Esperti in Termoidraulica</span>
+            <h1>Soluzioni Idriche <br>di Alta Classe.</h1>
+            <p>Riparazioni certificate e installazioni di design per la tua casa.</p>
+            <div class="hero-btns">
+                <a href="#servizi" class="btn-primary">I Nostri Servizi</a>
+                <a href="tel:+393330000000" class="btn-outline">SOS Idraulico</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servizi" class="services">
+        <div class="container">
+            <h2 class="section-title">Servizi Specializzati</h2>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <h3>🚿 Arredo Bagno</h3>
+                    <p>Sistemi doccia e rubinetteria di lusso.</p>
+                </div>
+                <div class="service-card reveal">
+                    <h3>🔥 Riscaldamento</h3>
+                    <p>Caldaie e impianti radianti efficienti.</p>
+                </div>
+                <div class="service-card reveal">
+                    <h3>🛠️ Emergenze</h3>
+                    <p>Riparazione perdite e spurghi immediati.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatti" class="contact-section">
+        <div class="container">
+            <h2 class="section-title reveal">Richiedi un Preventivo</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item"><span>📍</span><p>Milano e Provincia</p></div>
+                    <div class="info-item"><span>📞</span><p>+39 333 000 0000</p></div>
+                    <div class="info-item"><span>✉️</span><p>info@h2omaster.it</p></div>
+                </div>
+                <form class="contact-form reveal">
+                    <div class="form-group"><input type="text" placeholder="Nome" required></div>
+                    <div class="form-group"><input type="email" placeholder="Email" required></div>
+                    <div class="form-group"><textarea placeholder="Come possiamo aiutarti?" rows="5" required></textarea></div>
+                    <button type="submit" class="btn-primary full-width">Invia Richiesta</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 H2O MASTER - Idraulica Professionale.</p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
