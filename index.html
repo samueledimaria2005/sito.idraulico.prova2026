@@ -1,93 +1,297 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>H2O Master | Idraulica d'Eccellenza</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H2O Master — Idraulica Professionale</title>
+<meta name="description" content="Idraulica professionale. Pronto intervento perdite, riparazioni, installazioni, riscaldamento. Disponibili anche il weekend.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <a href="tel:+393330000000" class="btn-call-fixed">
-        <span class="phone-icon">📞</span>
-        <span class="call-text">Chiama Ora</span>
-    </a>
+<!-- TOPBAR EMERGENZA -->
+<div class="topbar">
+  <span><i class="fas fa-circle-exclamation"></i> Perdita d'acqua? Chiamaci subito —</span>
+  <a href="tel:+393330000000"><strong>+39 333 000 0000</strong></a>
+  <span class="topbar-sep">|</span>
+  <span>Disponibili anche Sabato e Domenica</span>
+</div>
 
-    <header>
-        <nav>
-            <div class="logo">H2O<span>MASTER</span></div>
-            <ul>
-                <li><a href="#servizi">Servizi</a></li>
-                <li><a href="#contatti" class="btn-nav">Pronto Intervento</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- NAV -->
+<nav id="nav">
+  <a class="logo" href="#">H2O<span>MASTER</span></a>
+  <ul class="nav-links">
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#come-lavoriamo">Come lavoriamo</a></li>
+    <li><a href="#preventivo">Preventivo</a></li>
+    <li><a href="tel:+393330000000" class="nav-emergency"><i class="fas fa-phone"></i> 333 000 0000</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span></button>
+</nav>
 
-    <section class="hero">
-        <div class="hero-content">
-            <span class="badge">Esperti in Termoidraulica</span>
-            <h1>Soluzioni Idriche <br>di Alta Classe.</h1>
-            <p>Riparazioni certificate e installazioni di design per la tua casa.</p>
-            <div class="hero-btns">
-                <a href="#servizi" class="btn-primary">I Nostri Servizi</a>
-                <a href="tel:+393330000000" class="btn-outline">SOS Idraulico</a>
-            </div>
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mob-close" id="mob-close"><i class="fas fa-times"></i></button>
+  <ul>
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#come-lavoriamo">Come lavoriamo</a></li>
+    <li><a href="#preventivo">Preventivo</a></li>
+    <li><a href="tel:+393330000000" class="mob-call"><i class="fas fa-phone"></i> Chiama ora</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><span class="badge-dot"></span> Pronto intervento attivo</div>
+      <h1>Soluzioni idriche<br><span>di alta classe.</span></h1>
+      <p class="hero-sub">Riparazioni certificate, installazioni premium e pronto intervento perdite. Operiamo su Milano e provincia con garanzia scritta su ogni lavoro.</p>
+      <div class="hero-ctas">
+        <a href="tel:+393330000000" class="btn-emergency"><i class="fas fa-phone-volume"></i> SOS Idraulico</a>
+        <a href="#servizi" class="btn-outline">I nostri servizi</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><i class="fas fa-shield-halved"></i><span>Garanzia scritta</span></div>
+        <div class="trust-item"><i class="fas fa-clock"></i><span>Intervento in 60 min</span></div>
+        <div class="trust-item"><i class="fas fa-star"></i><span>4.9/5 su Google</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=700&q=80" alt="Idraulico al lavoro" loading="lazy">
+        <div class="hero-img-card">
+          <i class="fas fa-tools"></i>
+          <div><strong>Tecnico in zona</strong><span>Disponibile ora</span></div>
         </div>
-    </section>
+      </div>
+    </div>
+  </div>
+  <div class="hero-numbers">
+    <div class="hn-item"><strong>500+</strong><span>Interventi completati</span></div>
+    <div class="hn-div"></div>
+    <div class="hn-item"><strong>10+</strong><span>Anni di esperienza</span></div>
+    <div class="hn-div"></div>
+    <div class="hn-item"><strong>60 min</strong><span>Tempo medio arrivo</span></div>
+    <div class="hn-div"></div>
+    <div class="hn-item"><strong>100%</strong><span>Lavori garantiti</span></div>
+  </div>
+</section>
 
-    <section id="servizi" class="services">
-        <div class="container">
-            <h2 class="section-title">Servizi Specializzati</h2>
-            <div class="services-grid">
-                <div class="service-card reveal">
-                    <h3>🚿 Arredo Bagno</h3>
-                    <p>Sistemi doccia e rubinetteria di lusso.</p>
-                </div>
-                <div class="service-card reveal">
-                    <h3>🔥 Riscaldamento</h3>
-                    <p>Caldaie e impianti radianti efficienti.</p>
-                </div>
-                <div class="service-card reveal">
-                    <h3>🛠️ Emergenze</h3>
-                    <p>Riparazione perdite e spurghi immediati.</p>
-                </div>
-            </div>
+<!-- PRONTO INTERVENTO BANNER -->
+<div class="emergency-strip">
+  <div class="es-inner">
+    <div class="es-text">
+      <i class="fas fa-triangle-exclamation"></i>
+      <div>
+        <strong>Emergenza idraulica?</strong>
+        <p>Perdita, allagamento, tubo rotto: siamo operativi 7 giorni su 7.</p>
+      </div>
+    </div>
+    <a href="tel:+393330000000" class="es-btn"><i class="fas fa-phone-volume"></i> Chiama subito: 333 000 0000</a>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section id="servizi" class="servizi">
+  <div class="section-head">
+    <p class="eyebrow">Cosa facciamo</p>
+    <h2>Servizi Specializzati</h2>
+    <p class="section-sub">Ogni intervento è eseguito da tecnici certificati con materiali di prima qualità.</p>
+  </div>
+  <div class="servizi-grid">
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-droplet-slash"></i></div>
+      <h3>Pronto Intervento Perdite</h3>
+      <p>Perdite visibili o occulte, tubi rotti, allagamenti. Interveniamo entro 60 minuti con la strumentazione per individuare il guasto senza demolire.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Rilevazione perdite occulte</li>
+        <li><i class="fas fa-check"></i> Riparazione tubi in pressione</li>
+        <li><i class="fas fa-check"></i> Pronto intervento allagamenti</li>
+      </ul>
+      <a href="tel:+393330000000" class="serv-cta">Chiama ora <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-shower"></i></div>
+      <h3>Arredo Bagno Premium</h3>
+      <p>Progettazione e installazione di sistemi doccia walk-in, vasche freestanding, rubinetteria di design e sanitari di ultima generazione.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Consulenza progettuale</li>
+        <li><i class="fas fa-check"></i> Installazione completa</li>
+        <li><i class="fas fa-check"></i> Fornitura materiali top brand</li>
+      </ul>
+      <a href="#preventivo" class="serv-cta">Preventivo <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-fire-flame-curved"></i></div>
+      <h3>Riscaldamento & Caldaie</h3>
+      <p>Installazione, sostituzione e manutenzione caldaie a condensazione. Impianti a pavimento radiante, termostati smart e manutenzione ordinaria e straordinaria.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Caldaie a condensazione</li>
+        <li><i class="fas fa-check"></i> Riscaldamento a pavimento</li>
+        <li><i class="fas fa-check"></i> Manutenzione periodica</li>
+      </ul>
+      <a href="#preventivo" class="serv-cta">Preventivo <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-wrench"></i></div>
+      <h3>Spurgo & Fognature</h3>
+      <p>Disostruzione scarichi, lavaggio colonne, videoispezione fognature. Interveniamo su scarichi intasati in bagno, cucina e cantine.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Disostruzione immediata</li>
+        <li><i class="fas fa-check"></i> Videoispezione</li>
+        <li><i class="fas fa-check"></i> Pulizia colonne condominiali</li>
+      </ul>
+      <a href="tel:+393330000000" class="serv-cta">Chiama ora <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-faucet-drip"></i></div>
+      <h3>Impianti Idrici</h3>
+      <p>Rifacimento completo dell'impianto idrico, sostituzione colonne, installazione autoclavi, pompe e addolcitori d'acqua.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Rifacimento impianti</li>
+        <li><i class="fas fa-check"></i> Installazione autoclave</li>
+        <li><i class="fas fa-check"></i> Addolcitori professionali</li>
+      </ul>
+      <a href="#preventivo" class="serv-cta">Preventivo <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-icon"><i class="fas fa-snowflake"></i></div>
+      <h3>Climatizzazione Idrica</h3>
+      <p>Installazione sistemi fan-coil, pompe di calore aria-acqua, distribuzione climatizzazione su impianti idronici centralizzati.</p>
+      <ul>
+        <li><i class="fas fa-check"></i> Pompe di calore</li>
+        <li><i class="fas fa-check"></i> Fan-coil e distribuzione</li>
+        <li><i class="fas fa-check"></i> Sistemi ibridi</li>
+      </ul>
+      <a href="#preventivo" class="serv-cta">Preventivo <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- COME LAVORIAMO -->
+<section id="come-lavoriamo" class="come-lavoriamo">
+  <div class="cl-inner">
+    <div class="cl-left reveal">
+      <p class="eyebrow">Il nostro metodo</p>
+      <h2>Veloci, precisi,<br>garantiti.</h2>
+      <p>Non mandiamo tecnici non qualificati. Ogni intervento è eseguito da personale certificato, con prezzi trasparenti comunicati prima di iniziare il lavoro.</p>
+      <a href="#preventivo" class="btn-primary">Richiedi preventivo gratuito</a>
+    </div>
+    <div class="cl-steps reveal">
+      <div class="cl-step">
+        <div class="step-n">01</div>
+        <div>
+          <h4>Chiamata o messaggio</h4>
+          <p>Contattaci per telefono o WhatsApp. Ti rispondiamo entro pochi minuti e raccogliamo le informazioni sul problema.</p>
         </div>
-    </section>
-
-    <section id="contatti" class="contact-section">
-        <div class="container">
-            <h2 class="section-title reveal">Richiedi un Preventivo</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <div class="info-item"><span>📍</span><p>Milano e Provincia</p></div>
-                    <div class="info-item"><span>📞</span><p>+39 333 000 0000</p></div>
-                    <div class="info-item"><span>✉️</span><p>info@h2omaster.it</p></div>
-                </div>
-                <form class="contact-form reveal">
-                    <div class="form-group"><input type="text" placeholder="Nome" required></div>
-                    <div class="form-group"><input type="email" placeholder="Email" required></div>
-                    <div class="form-group"><textarea placeholder="Come possiamo aiutarti?" rows="5" required></textarea></div>
-                    <button type="submit" class="btn-primary full-width">Invia Richiesta</button>
-                </form>
-            </div>
+      </div>
+      <div class="cl-step">
+        <div class="step-n">02</div>
+        <div>
+          <h4>Sopralluogo e preventivo</h4>
+          <p>Il tecnico arriva, valuta il problema e ti fornisce un preventivo chiaro prima di toccare qualsiasi cosa. Nessuna sorpresa in fattura.</p>
         </div>
-    </section>
+      </div>
+      <div class="cl-step">
+        <div class="step-n">03</div>
+        <div>
+          <h4>Intervento e garanzia</h4>
+          <p>Eseguiamo il lavoro con materiali certificati. Al termine rilasciamo garanzia scritta su pezzi e manodopera.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <footer>
-        <p>&copy; 2026 H2O MASTER - Idraulica Professionale.</p>
-    </footer>
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="section-head">
+    <p class="eyebrow">I nostri lavori</p>
+    <h2>Qualità che si vede.</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gal-item tall"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Bagno ristrutturato" loading="lazy"><div class="gal-overlay"><span>Bagno completo</span></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Rubinetteria design" loading="lazy"><div class="gal-overlay"><span>Rubinetteria premium</span></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=600&q=80" alt="Intervento tecnico" loading="lazy"><div class="gal-overlay"><span>Pronto intervento</span></div></div>
+    <div class="gal-item wide"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80" alt="Impianto riscaldamento" loading="lazy"><div class="gal-overlay"><span>Impianto riscaldamento</span></div></div>
+  </div>
+</section>
 
-    <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-    </script>
+<!-- PREVENTIVO -->
+<section id="preventivo" class="preventivo">
+  <div class="prev-inner">
+    <div class="prev-left reveal">
+      <p class="eyebrow">Contatti</p>
+      <h2>Richiedi il tuo<br>preventivo gratuito.</h2>
+      <p>Compila il modulo oppure contattaci direttamente. Rispondiamo sempre entro 30 minuti in orario lavorativo.</p>
+      <div class="prev-contacts">
+        <a href="tel:+393330000000" class="pc-item"><div class="pci"><i class="fas fa-phone"></i></div><div><strong>333 000 0000</strong><span>Lun–Dom 7:00–21:00</span></div></a>
+        <a href="mailto:info@h2omaster.it" class="pc-item"><div class="pci"><i class="fas fa-envelope"></i></div><div><strong>info@h2omaster.it</strong><span>Risposta entro 24h</span></div></a>
+        <a href="https://wa.me/393330000000" class="pc-item" target="_blank"><div class="pci wa"><i class="fab fa-whatsapp"></i></div><div><strong>WhatsApp</strong><span>Il canale più rapido</span></div></a>
+      </div>
+      <div class="zona"><i class="fas fa-map-marker-alt"></i> Operiamo su <strong>Milano e Provincia</strong></div>
+    </div>
+    <div class="prev-form reveal">
+      <form id="prev-form">
+        <div class="f-field">
+          <label>Tipo di intervento</label>
+          <select name="tipo" required>
+            <option value="" disabled selected>Seleziona il servizio</option>
+            <option>Pronto intervento / perdita</option>
+            <option>Arredo bagno</option>
+            <option>Caldaia / riscaldamento</option>
+            <option>Spurgo scarichi</option>
+            <option>Impianto idrico</option>
+            <option>Climatizzazione idrica</option>
+            <option>Altro</option>
+          </select>
+        </div>
+        <div class="f-row">
+          <div class="f-field"><label>Nome</label><input type="text" placeholder="Il tuo nome" required></div>
+          <div class="f-field"><label>Telefono</label><input type="tel" placeholder="+39 …" required></div>
+        </div>
+        <div class="f-field"><label>Email</label><input type="email" placeholder="La tua email"></div>
+        <div class="f-field"><label>Descrizione</label><textarea rows="3" placeholder="Descrivi brevemente il problema o l'intervento che ti serve…"></textarea></div>
+        <div class="f-field"><label>Quando preferisci?</label>
+          <div class="radio-row">
+            <label class="r-opt"><input type="radio" name="quando" value="urgente"><span><i class="fas fa-bolt"></i> Urgente</span></label>
+            <label class="r-opt"><input type="radio" name="quando" value="settimana"><span>Questa settimana</span></label>
+            <label class="r-opt"><input type="radio" name="quando" value="programmato"><span>Da programmare</span></label>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit">Invia richiesta <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div>
+      <p class="foot-logo">H2O<span>MASTER</span></p>
+      <p class="foot-sub">Idraulica Professionale · Milano e Provincia</p>
+    </div>
+    <div class="foot-links">
+      <a href="#servizi">Servizi</a>
+      <a href="#come-lavoriamo">Come lavoriamo</a>
+      <a href="#preventivo">Preventivo</a>
+    </div>
+    <div class="foot-contacts">
+      <a href="tel:+393330000000"><i class="fas fa-phone"></i> 333 000 0000</a>
+      <a href="mailto:info@h2omaster.it"><i class="fas fa-envelope"></i> info@h2omaster.it</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2026 H2O Master — P.IVA 00000000000</p>
+    <p>Sito realizzato da <a href="#">Samuele Di Maria</a></p>
+  </div>
+</footer>
+
+<a href="tel:+393330000000" class="call-float" aria-label="Chiama ora"><i class="fas fa-phone"></i></a>
+
+<script src="script.js"></script>
 </body>
 </html>
